@@ -1,0 +1,31 @@
+---
+title: "Mary Rejoicing, Rachel Weeping"
+date: 2026-12-26
+categories:
+  - words
+---
+
+![Mary rejoicing, Rachel weeping](YOUR_IMAGE_URL_HERE)
+
+“A cry of anguish is heard in Ramah—
+and weeping unrestrained.
+Rachel weeps for her children,
+refusing to be comforted—
+for her children are dead.”
+—Jeremiah 31:15 (NLT)
+
+How shall we reconcile the glorious birth of the Savior with these bloody deaths?
+
+The tragedy that occurred in Bethlehem, when Herod ordered the slaughter of all the infant boys, is part of the Christmas story, though we tend to allow sleigh bells, evergreens, and shopping frenzies to push it out of view.
+
+What does one say to the mothers of those boys? Their deaths made no sense.
+
+Perhaps, if the mothers of Bethlehem had understood that the birth of the Savior would cost them the lives of their sons, they might have returned their tickets. Had they also known of the dream that alerted Joseph to flee, they might have asked, “What harm would there have been in God sending us dreams, too?”
+
+It could even be argued, in a twisted way, that it might have been more “just” if Joseph and Mary’s son had perished with the other boys. Then the aching question would never have arisen: Why did God save Him and not them?
+
+Yet the gospel points elsewhere: in saving the One, God was working to save them all.
+
+Perhaps Jesus had to escape so that He could face the day when the angels would not intervene and Joseph would not whisk Him away to Egypt; when Mary, not Rachel, would weep and find no comfort.
+
+Rachel’s anguish speaks for all who suffer tragedy and ask why God did not intervene. It points to a Savior who entered our suffering, was spared then so that He could give His life, not only for those children and their mothers but for us all.
