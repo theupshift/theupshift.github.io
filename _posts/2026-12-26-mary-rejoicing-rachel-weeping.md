@@ -1,10 +1,13 @@
 ---
+layout: post
 title: "Mary Rejoicing, Rachel Weeping"
 date: 2026-12-26
 categories:
   - words
 description: "The tragedy of Bethlehem is part of the Christmas story, yet its sorrow is often pushed out of view. A reflection on suffering, divine intervention, and the Savior who entered our pain."
-image: "https://theupshift.github.io/images/18950672-0860-4E70-88C3-0C774480DDED.png"
+image:
+  path: "https://theupshift.github.io/images/18950672-0860-4E70-88C3-0C774480DDED.png"
+  alt: "Mary rejoicing, Rachel weeping"
 ---
 
 <p align="center"><small><em>“A cry of anguish is heard in Ramah, and weeping unrestrained. Rachel weeps for her children, refusing to be comforted, for her children are dead.” —Jeremiah 31:15 (NLT)</em></small></p>
