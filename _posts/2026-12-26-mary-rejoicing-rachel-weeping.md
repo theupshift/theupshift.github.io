@@ -12,7 +12,7 @@ refusing to be comforted—<br>
 for her children are dead.”<br>
 —Jeremiah 31:15 (NLT)</em></small></p>
 
-![Mary rejoicing, Rachel weeping](https://raw.githubusercontent.com/theupshift/theupshift.github.io/master/images/18950672-0860-4E70-88C3-0C774480DDED.png)
+<p align="center"><img src="https://raw.githubusercontent.com/theupshift/theupshift.github.io/master/images/18950672-0860-4E70-88C3-0C774480DDED.png" alt="Mary rejoicing, Rachel weeping" style="max-width:100%;height:auto;border-radius:24px;-webkit-mask-image:radial-gradient(ellipse at center, #000 68%, transparent 100%);mask-image:radial-gradient(ellipse at center, #000 68%, transparent 100%);" /></p>
 
 How shall we reconcile the glorious birth of the Savior with these bloody deaths?
 
