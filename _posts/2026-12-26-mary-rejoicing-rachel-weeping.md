@@ -16,7 +16,7 @@ image:
 
 How shall we reconcile the glorious birth of the Savior with these bloody deaths?
 
-The tragedy that occurred in Bethlehem, when Herod ordered the slaughter of all the infant boys, is part of the Christmas story, though we tend to allow sleigh bells, evergreens, and shopping frenzies to push it out of view.
+The tragedy that occurred in Bethlehem, when Herod ordered the slaughter of all the infant boys, is part of the Christmas story, though we tend to allow sleigh bells, evergreens, and shopping frenzies to push it out of view.<sup>1</sup>
 
 What does one say to the mothers of those boys? Their deaths made no sense.
 
@@ -34,4 +34,4 @@ Rachel’s anguish speaks for all who suffer tragedy and ask why God did not int
 P.S. A little gift for the kids and cartoon lovers: [a full-length, AI-generated anime story about Jesus. Such a cool idea!](https://youtu.be/j0Un-8IeHfM?si=QgIOByVxxBuGQ5nQ)
 
 
-<small>Adapted from [“Mary rejoicing, Rachel weeping”](https://www.christianitytoday.com/1997/12/mary-rejoicing-rachel-weeping/), *Christianity Today*, December 8, 1997.</small>
+<small>1. Adapted from [“Mary rejoicing, Rachel weeping”](https://www.christianitytoday.com/1997/12/mary-rejoicing-rachel-weeping/), *Christianity Today*, December 8, 1997.</small>
