@@ -16,7 +16,7 @@ image:
 
 How shall we reconcile the glorious birth of the Savior with these bloody deaths?
 
-The tragedy that occurred in Bethlehem, when Herod ordered the slaughter of all the infant boys, is part of the Christmas story, though we tend to allow sleigh bells, evergreens, and shopping frenzies to push it out of view.<sup id="fnref:1"><a href="#fn:1" style="color: rgb(var(--color-accent));">1</a></sup>
+The tragedy that occurred in Bethlehem, when Herod ordered the slaughter of all the infant boys, is part of the Christmas story, though we tend to allow sleigh bells, evergreens, and shopping frenzies to push it out of view.
 
 What does one say to the mothers of those boys? Their deaths made no sense.
 
