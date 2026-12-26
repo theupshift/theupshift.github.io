@@ -36,6 +36,6 @@ P.S. A little gift for the kids and cartoon lovers: [a full-length, AI-generated
 
 <div class="footnotes" role="doc-endnotes">
   <ol>
-    <li id="fn:1"><p>Partly adapted from “Mary rejoicing, Rachel weeping.” <em>Christianity Today</em>. 1997 Dec 8. <a href="https://www.christianitytoday.com/1997/12/mary-rejoicing-rachel-weeping/">christianitytoday.com</a>. <a href="#fnref:1" class="reversefootnote">↩</a></p></li>
+    <li id="fn:1"><p>Partly adapted from “Mary rejoicing, Rachel weeping.” <em>Christianity Today</em>. 1997 Dec 8. <a href="https://www.christianitytoday.com/1997/12/mary-rejoicing-rachel-weeping/">christianitytoday.com</a>.</p></li>
   </ol>
 </div>
