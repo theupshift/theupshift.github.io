@@ -6,7 +6,7 @@ categories:
 image: "https://raw.githubusercontent.com/theupshift/theupshift.github.io/master/images/18950672-0860-4E70-88C3-0C774480DDED.png"
 ---
 
-<p align="center"><small><em>“A cry of anguish is heard in Ramah—and weeping unrestrained. Rachel weeps for her children, refusing to be comforted—for her children are dead.” —Jeremiah 31:15 (NLT)</em></small></p>
+<p align="center"><small><em>“A cry of anguish is heard in Ramah, and weeping unrestrained. Rachel weeps for her children, refusing to be comforted, for her children are dead.” —Jeremiah 31:15 (NLT)</em></small></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/theupshift/theupshift.github.io/master/images/18950672-0860-4E70-88C3-0C774480DDED.png" alt="Mary rejoicing, Rachel weeping" style="display:block;width:100%;max-width:100%;height:auto;border-radius:24px;-webkit-mask-image:radial-gradient(ellipse at center, #000 48%, rgba(0,0,0,.9) 65%, rgba(0,0,0,.55) 82%, transparent 100%);mask-image:radial-gradient(ellipse at center, #000 48%, rgba(0,0,0,.9) 65%, rgba(0,0,0,.55) 82%, transparent 100%);" /></p>
 
