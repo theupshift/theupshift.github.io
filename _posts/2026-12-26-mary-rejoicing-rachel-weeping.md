@@ -7,12 +7,12 @@ categories:
 
 ![Mary rejoicing, Rachel weeping](YOUR_IMAGE_URL_HERE)
 
-“A cry of anguish is heard in Ramah—
-and weeping unrestrained.
-Rachel weeps for her children,
-refusing to be comforted—
-for her children are dead.”
-—Jeremiah 31:15 (NLT)
+<p align="center"><em>“A cry of anguish is heard in Ramah—<br>
+and weeping unrestrained.<br>
+Rachel weeps for her children,<br>
+refusing to be comforted—<br>
+for her children are dead.”<br>
+—Jeremiah 31:15 (NLT)</em></p>
 
 How shall we reconcile the glorious birth of the Savior with these bloody deaths?
 
