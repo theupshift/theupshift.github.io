@@ -29,4 +29,4 @@ Rachel’s anguish speaks for all who suffer tragedy and ask why God did not int
 
 Happy Boxing Day!
 
-P.S. A little gift for the anime lover in you: [such a cool idea!](https://youtu.be/j0Un-8IeHfM?si=QgIOByVxxBuGQ5nQ)
+P.S. A little gift for the kids and cartoon lovers: [a full-length, AI-generated story of Jesus. Such a cool idea!](https://youtu.be/j0Un-8IeHfM?si=QgIOByVxxBuGQ5nQ)
