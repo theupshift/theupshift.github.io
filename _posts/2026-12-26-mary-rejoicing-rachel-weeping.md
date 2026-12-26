@@ -14,9 +14,9 @@ image:
 
 <p align="center"><img src="https://raw.githubusercontent.com/theupshift/theupshift.github.io/master/images/18950672-0860-4E70-88C3-0C774480DDED.jpg" alt="Mary rejoicing, Rachel weeping" style="display:block;width:100%;max-width:100%;height:auto;border-radius:24px;-webkit-mask-image:radial-gradient(ellipse at center, #000 48%, rgba(0,0,0,.9) 65%, rgba(0,0,0,.55) 82%, transparent 100%);mask-image:radial-gradient(ellipse at center, #000 48%, rgba(0,0,0,.9) 65%, rgba(0,0,0,.55) 82%, transparent 100%);" /></p>
 
-How shall we reconcile the glorious birth of the Savior with these bloody deaths?
-
 The tragedy that occurred in Bethlehem, when Herod ordered the slaughter of all the infant boys, is part of the Christmas story, though we tend to allow sleigh bells, evergreens, and shopping frenzies to push it out of view.
+
+How shall we reconcile the glorious birth of the Savior with these bloody deaths?
 
 What does one say to the mothers of those boys? Their deaths made no sense.
 
