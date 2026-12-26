@@ -27,6 +27,4 @@ Perhaps Jesus had to escape so that He could face the day when the angels would 
 
 Rachel’s anguish speaks for all who suffer tragedy and ask why God did not intervene. It points to a Savior who entered our suffering, was spared then so that He could give His life, not only for those children and their mothers but for us all.
 
-Happy Boxing Day!
-
 P.S. A little gift for the kids and cartoon lovers: [a full-length, AI-generated story of Jesus. Such a cool idea!](https://youtu.be/j0Un-8IeHfM?si=QgIOByVxxBuGQ5nQ)
