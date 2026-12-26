@@ -5,14 +5,14 @@ categories:
   - words
 ---
 
-![Mary rejoicing, Rachel weeping](YOUR_IMAGE_URL_HERE)
-
-<p align="center"><em>“A cry of anguish is heard in Ramah—<br>
+<p align="center"><small><em>“A cry of anguish is heard in Ramah—<br>
 and weeping unrestrained.<br>
 Rachel weeps for her children,<br>
 refusing to be comforted—<br>
 for her children are dead.”<br>
-—Jeremiah 31:15 (NLT)</em></p>
+—Jeremiah 31:15 (NLT)</em></small></p>
+
+![Mary rejoicing, Rachel weeping](YOUR_IMAGE_URL_HERE)
 
 How shall we reconcile the glorious birth of the Savior with these bloody deaths?
 
