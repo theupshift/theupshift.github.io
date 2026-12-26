@@ -20,7 +20,7 @@ The tragedy that occurred in Bethlehem, when Herod ordered the slaughter of all 
 
 What does one say to the mothers of those boys? Their deaths made no sense.
 
-Perhaps, if the mothers of Bethlehem had understood that the birth of the Savior would cost them the lives of their sons, they might have returned their tickets. Had they also known of the dream that alerted Joseph to flee, they might have asked, “What harm would there have been in God sending us dreams, too?”
+> Maybe, if the mothers of Bethlehem had understood that the birth of the Savior would cost them the lives of their sons, they might have returned their tickets. Had they also known of the dream that alerted Joseph to flee, they might have asked, “What harm would there have been in God sending us dreams, too?”
 
 It could even be argued, in a twisted way, that it might have been more “just” if Joseph and Mary’s son had perished with the other boys. Then the aching question would never have arisen: Why did God save Him and not them?
 
